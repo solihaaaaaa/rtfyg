@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Portfolio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+
+        :root {
+            --cian: #00EEFF;
+            --poppins: "Poppins", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-[#1F242D] font-[var(--poppins)] text-white">
+    <!-- Navbar -->
+    <nav class="py-6">
+        <div class="container flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold">Portfolio</a>
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#" class="hover:text-[#00EEFF] text-white transition-colors">Home</a></li>
+                <li><a href="#" class="text-gray-400 hover:text-[#00EEFF] text-white transition-colors">About</a></li>
+                <li><a href="#" class="text-gray-400 hover:text-[#00EEFF] text-white transition-colors">Services</a>
+                </li>
+                <li><a href="#" class="text-gray-400 hover:text-[#00EEFF] text-white transition-colors">Portfolio</a>
+                </li>
+                <li><a href="#" class="text-gray-400 hover:text-[#00EEFF] text-white transition-colors">Contact</a></li>
+            </ul>
+            <!-- Mobile menu button -->
+            <button class="md:hidden text-white">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="py-16">
+        <div class="container">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <!-- Left Column - Text Content -->
+                <div class="md:w-1/2 mb-12 md:mb-0">
+                    <p class="text-lg mb-2">Hello It's Me</p>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-2">John Kendric</h1>
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold mb-6">
+                        And I'm a <span class="text-[#00EEFF]">Frontend Develo|</span>
+                    </h2>
+                    <p class="text-gray-300 mb-8 max-w-lg">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                        laboris.
+                    </p>
+
+                    <!-- Social Media Icons -->
+                    <div class="flex space-x-4 mb-8">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full border-2 border-[#00EEFF] flex items-center justify-center text-[#00EEFF] hover:bg-[#00EEFF] hover:text-[#1F242D] transition-all">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full border-2 border-[#00EEFF] flex items-center justify-center text-[#00EEFF] hover:bg-[#00EEFF] hover:text-[#1F242D] transition-all">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full border-2 border-[#00EEFF] flex items-center justify-center text-[#00EEFF] hover:bg-[#00EEFF] hover:text-[#1F242D] transition-all">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full border-2 border-[#00EEFF] flex items-center justify-center text-[#00EEFF] hover:bg-[#00EEFF] hover:text-[#1F242D] transition-all">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+
+                    <!-- Download CV Button -->
+                    <a href="#"
+                        class="inline-block bg-[#00EEFF] text-[#1F242D] font-semibold py-3 px-6 rounded-full shadow-lg shadow-[#00EEFF]/30 hover:bg-[#00d9e9] transition-all">
+                        Download CV
+                    </a>
+                </div>
+
+                <!-- Right Column - Hexagon Image -->
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="./images/person.png" alt="">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Menu (hidden by default) -->
+    <div class="md:hidden bg-[#2A303C] py-4 hidden" id="mobileMenu">
+        <div class="container">
+            <ul class="space-y-4">
+                <li><a href="#" class="block text-[#00EEFF] py-2">Home</a></li>
+                <li><a href="#" class="block text-gray-400 hover:text-white py-2">About</a></li>
+                <li><a href="#" class="block text-gray-400 hover:text-white py-2">Services</a></li>
+                <li><a href="#" class="block text-gray-400 hover:text-white py-2">Portfolio</a></li>
+                <li><a href="#" class="block text-gray-400 hover:text-white py-2">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle functionality
+        document.querySelector('button').addEventListener('click', function () {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script> 
+
+  <!-- Our Services Section -->
+  <section class="py-16 px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold">
+        Our <span class="text-sky-400">Services</span>
+      </h2>
+    </div>
+
+    <!-- Cards Container -->
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-gray-800 rounded-2xl shadow-lg p-8 text-center transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-sky-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold mb-3">Web Development</h3>
+        <p class="text-gray-400 mb-6">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis iure nisi dolor recusandae voluptas.
+        </p>
+        <a href="#" class="bg-sky-400 text-gray-900 font-medium px-5 py-2 rounded-full hover:bg-sky-300 transition">
+          Read More
+        </a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-gray-800 rounded-2xl shadow-lg p-8 text-center transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-sky-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536M9 13l3 3L20.485 7.515a2.121 2.121 0 00-3-3L9 13z"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold mb-3">Graphic Design</h3>
+        <p class="text-gray-400 mb-6">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis iure nisi dolor recusandae voluptas.
+        </p>
+        <a href="#" class="bg-sky-400 text-gray-900 font-medium px-5 py-2 rounded-full hover:bg-sky-300 transition">
+          Read More
+        </a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-gray-800 rounded-2xl shadow-lg p-8 text-center transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-sky-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 11V7a4 4 0 014-4h4m-5 8h5m-5 4h5m-5 4h5"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold mb-3">Digital Marketing</h3>
+        <p class="text-gray-400 mb-6">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis iure nisi dolor recusandae voluptas.
+        </p>
+        <a href="#" class="bg-sky-400 text-gray-900 font-medium px-5 py-2 rounded-full hover:bg-sky-300 transition">
+          Read More
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Latest Project Section -->
+  <section class="py-16 px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold">
+        Latest <span class="text-sky-400">Project</span>
+      </h2>
+    </div>
+
+    <!-- Grid Container -->
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      
+      <!-- Project Card -->
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transform transition duration-300">
+        <img src="./images/grid__img.jpg.png" alt="Project 1" class="w-full h-48 object-cover">
+      </div>
+
+      <!-- Project Card -->
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transform transition duration-300">
+        <img src="./images/grid__img.jpg.png" alt="Project 2" class="w-full h-48 object-cover">
+      </div>
+
+      <!-- Project Card -->
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transform transition duration-300">
+        <img src="./images/grid__img.jpg.png" alt="Project 3" class="w-full h-48 object-cover">
+      </div>
+      <!-- Project Card -->
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transform transition duration-300">
+        <img src="./images/grid__img.jpg.png" alt="Project 4" class="w-full h-48 object-cover">
+      </div>
+
+      <!-- Project Card -->
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transform transition duration-300">
+        <img src="./images/grid__img.jpg.png" alt="Project 5" class="w-full h-48 object-cover">
+      </div>
+
+      <!-- Project Card -->
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transform transition duration-300">
+        <img src="./images/grid__img.jpg.png" alt="Project 6" class="w-full h-48 object-cover">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="flex-grow py-16 px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold">
+        Contact <span class="text-sky-400">Me!</span>
+      </h2>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="max-w-3xl mx-auto bg-gray-800 rounded-2xl shadow-lg p-8">
+      <form action="#" method="POST" class="space-y-6">
+        <!-- Row 1 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <input type="text" placeholder="Full Name"
+            class="w-full p-3 rounded-lg bg-gray-900 border border-gray-700 text-white focus:ring-2 focus:ring-sky-400 outline-none">
+          <input type="email" placeholder="Email Address"
+            class="w-full p-3 rounded-lg bg-gray-900 border border-gray-700 text-white focus:ring-2 focus:ring-sky-400 outline-none">
+        </div>
+
+        <!-- Row 2 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <input type="text" placeholder="Mobile Number"
+            class="w-full p-3 rounded-lg bg-gray-900 border border-gray-700 text-white focus:ring-2 focus:ring-sky-400 outline-none">
+          <input type="text" placeholder="Email Subject"
+            class="w-full p-3 rounded-lg bg-gray-900 border border-gray-700 text-white focus:ring-2 focus:ring-sky-400 outline-none">
+        </div>
+
+        <!-- Message -->
+        <textarea rows="5" placeholder="Your Message"
+          class="w-full p-3 rounded-lg bg-gray-900 border border-gray-700 text-white focus:ring-2 focus:ring-sky-400 outline-none"></textarea>
+
+        <!-- Button -->
+        <div class="text-center">
+          <button type="submit"
+            class="px-8 py-3 bg-sky-400 text-gray-900 font-semibold rounded-full hover:bg-sky-300 transition">
+            Send Message
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 py-4 text-center text-gray-400 text-sm">
+    <p>Copyright © 2023 by <span class="text-sky-400">Coderhal</span> | All Rights Reserved.</p>
+  </footer>
+
+
+
+
+</body>
+
+</html>
